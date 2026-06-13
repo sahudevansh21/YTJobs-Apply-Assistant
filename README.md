@@ -80,3 +80,12 @@ npx serve .
 
 ### Option 3: VS Code Live Server
 Right-click `index.html` and click **"Open with Live Server"**.
+
+---
+
+## ✉️ Contact & Support
+
+Created by **Devansh Sahu**. For any inquiries, suggestions, or contributions, feel free to contact me:
+* Email: [sahudevansh21@gmail.com](mailto:sahudevansh21@gmail.com)
+* GitHub: [@sahudevansh21](https://github.com/sahudevansh21)
+
